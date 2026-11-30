@@ -21459,9 +21459,9 @@ JsonWriter_$34.prototype = {
 			if(o == null) {
 				return firstIndent + "null";
 			}
-			var decl = [indent + space + "\"chartEditorLiveInputStyle\": " + new JsonWriter_$36({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.chartEditorLiveInputStyle,space,level + 1,false,onAllOptionalNull),indent + space + "\"chartEditorWaveformPos\": " + new JsonWriter_$38({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.chartEditorWaveformPos,space,level + 1,false,onAllOptionalNull),indent + space + "\"constantScroll\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.constantScroll,space,level + 1,false,onAllOptionalNull),indent + space + "\"constantScrollSpeed\": " + new JsonWriter_$40({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.constantScrollSpeed,space,level + 1,false,onAllOptionalNull),indent + space + "\"downscroll\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.downscroll,space,level + 1,false,onAllOptionalNull),indent + space + "\"gridBackingAlpha\": " + new JsonWriter_$40({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.gridBackingAlpha,space,level + 1,false,onAllOptionalNull),indent + space + "\"hasBackup\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.hasBackup,space,level + 1,false,onAllOptionalNull),indent + space + "\"hiddenPlaybarItems\": " + new JsonWriter_$30({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.hiddenPlaybarItems,space,level + 1,false,onAllOptionalNull),indent + space + "\"hitsoundVolumeOpponent\": " + new JsonWriter_$40({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.hitsoundVolumeOpponent,space,level + 1,false,onAllOptionalNull),indent + space + "\"hitsoundVolumePlayer\": " + new JsonWriter_$40({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.hitsoundVolumePlayer,space,level + 1,false,onAllOptionalNull),indent + space + "\"instVolume\": " + new JsonWriter_$40({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.instVolume,space,level + 1,false,onAllOptionalNull),indent + space + "\"metronomeVolume\": " + new JsonWriter_$40({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.metronomeVolume,space,level + 1,false,onAllOptionalNull),indent + space + "\"noteQuant\": " + new JsonWriter_$42({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.noteQuant,space,level + 1,false,onAllOptionalNull),indent + space + "\"opponentVoiceVolume\": " + new JsonWriter_$40({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.opponentVoiceVolume,space,level + 1,false,onAllOptionalNull),indent + space + "\"playbackSpeed\": " + new JsonWriter_$40({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.playbackSpeed,space,level + 1,false,onAllOptionalNull),indent + space + "\"playerVoiceVolume\": " + new JsonWriter_$40({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.playerVoiceVolume,space,level + 1,false,onAllOptionalNull),indent + space + "\"playtestAudioSettings\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.playtestAudioSettings,space,level + 1,false,onAllOptionalNull),indent + space + "\"playtestBotPlayMode\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.playtestBotPlayMode,space,level + 1,false,onAllOptionalNull),indent + space + "\"playtestPracticeMode\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.playtestPracticeMode,space,level + 1,false,onAllOptionalNull),indent + space + "\"playtestResultsSettings\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.playtestResultsSettings,space,level + 1,false,onAllOptionalNull),indent + space + "\"playtestSongScripts\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.playtestSongScripts,space,level + 1,false,onAllOptionalNull),indent + space + "\"playtestStartTime\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.playtestStartTime,space,level + 1,false,onAllOptionalNull),indent + space + "\"previousFiles\": " + new JsonWriter_$30({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.previousFiles,space,level + 1,false,onAllOptionalNull),indent + space + "\"showBeatLines\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.showBeatLines,space,level + 1,false,onAllOptionalNull),indent + space + "\"showCursorLine\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.showCursorLine,space,level + 1,false,onAllOptionalNull),indent + space + "\"showDifficultyHeatmap\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.showDifficultyHeatmap,space,level + 1,false,onAllOptionalNull),indent + space + "\"showInstrumentalWaveform\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.showInstrumentalWaveform,space,level + 1,false,onAllOptionalNull),indent + space + "\"showNoteKinds\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.showNoteKinds,space,level + 1,false,onAllOptionalNull),indent + space + "\"showPreviewReflections\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.showPreviewReflections,space,level + 1,false,onAllOptionalNull),indent + space + "\"showSnapLines\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.showSnapLines,space,level + 1,false,onAllOptionalNull),indent + space + "\"showSubtitles\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.showSubtitles,space,level + 1,false,onAllOptionalNull),indent + space + "\"stackedNoteThreshold\": " + new JsonWriter_$40({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.stackedNoteThreshold,space,level + 1,false,onAllOptionalNull),indent + space + "\"theme\": " + new JsonWriter_$32({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.theme,space,level + 1,false,onAllOptionalNull),indent + space + "\"themeMusic\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.themeMusic,space,level + 1,false,onAllOptionalNull),indent + space + "\"uiScale\": " + new JsonWriter_$40({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.uiScale,space,level + 1,false,onAllOptionalNull),indent + space + "\"waveformFilter\": " + new JsonWriter_$44({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.waveformFilter,space,level + 1,false,onAllOptionalNull),indent + space + "\"waveformFilterStrength\": " + new JsonWriter_$40({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.waveformFilterStrength,space,level + 1,false,onAllOptionalNull),indent + space + "\"zoomLevel\": " + new JsonWriter_$42({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.zoomLevel,space,level + 1,false,onAllOptionalNull)];
-			var defaultSkips = [false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false];
-			var nullSkips = [o.chartEditorLiveInputStyle == null,o.chartEditorWaveformPos == null,o.constantScroll == null,o.constantScrollSpeed == null,o.downscroll == null,o.gridBackingAlpha == null,o.hasBackup == null,o.hiddenPlaybarItems == null,o.hitsoundVolumeOpponent == null,o.hitsoundVolumePlayer == null,o.instVolume == null,o.metronomeVolume == null,o.noteQuant == null,o.opponentVoiceVolume == null,o.playbackSpeed == null,o.playerVoiceVolume == null,o.playtestAudioSettings == null,o.playtestBotPlayMode == null,o.playtestPracticeMode == null,o.playtestResultsSettings == null,o.playtestSongScripts == null,o.playtestStartTime == null,o.previousFiles == null,o.showBeatLines == null,o.showCursorLine == null,o.showDifficultyHeatmap == null,o.showInstrumentalWaveform == null,o.showNoteKinds == null,o.showPreviewReflections == null,o.showSnapLines == null,o.showSubtitles == null,o.stackedNoteThreshold == null,o.theme == null,o.themeMusic == null,o.uiScale == null,o.waveformFilter == null,o.waveformFilterStrength == null,o.zoomLevel == null];
+			var decl = [indent + space + "\"chartEditorLiveInputStyle\": " + new JsonWriter_$36({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.chartEditorLiveInputStyle,space,level + 1,false,onAllOptionalNull),indent + space + "\"chartEditorWaveformPos\": " + new JsonWriter_$38({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.chartEditorWaveformPos,space,level + 1,false,onAllOptionalNull),indent + space + "\"constantScroll\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.constantScroll,space,level + 1,false,onAllOptionalNull),indent + space + "\"constantScrollSpeed\": " + new JsonWriter_$40({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.constantScrollSpeed,space,level + 1,false,onAllOptionalNull),indent + space + "\"downscroll\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.downscroll,space,level + 1,false,onAllOptionalNull),indent + space + "\"gridBackingAlpha\": " + new JsonWriter_$40({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.gridBackingAlpha,space,level + 1,false,onAllOptionalNull),indent + space + "\"hasBackup\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.hasBackup,space,level + 1,false,onAllOptionalNull),indent + space + "\"hiddenPlaybarItems\": " + new JsonWriter_$30({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.hiddenPlaybarItems,space,level + 1,false,onAllOptionalNull),indent + space + "\"hitsoundVolumeOpponent\": " + new JsonWriter_$40({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.hitsoundVolumeOpponent,space,level + 1,false,onAllOptionalNull),indent + space + "\"hitsoundVolumePlayer\": " + new JsonWriter_$40({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.hitsoundVolumePlayer,space,level + 1,false,onAllOptionalNull),indent + space + "\"instVolume\": " + new JsonWriter_$40({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.instVolume,space,level + 1,false,onAllOptionalNull),indent + space + "\"metronomeVolume\": " + new JsonWriter_$40({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.metronomeVolume,space,level + 1,false,onAllOptionalNull),indent + space + "\"noteQuant\": " + new JsonWriter_$42({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.noteQuant,space,level + 1,false,onAllOptionalNull),indent + space + "\"opponentVoiceVolume\": " + new JsonWriter_$40({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.opponentVoiceVolume,space,level + 1,false,onAllOptionalNull),indent + space + "\"playbackSpeed\": " + new JsonWriter_$40({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.playbackSpeed,space,level + 1,false,onAllOptionalNull),indent + space + "\"playerVoiceVolume\": " + new JsonWriter_$40({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.playerVoiceVolume,space,level + 1,false,onAllOptionalNull),indent + space + "\"playtestAudioSettings\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.playtestAudioSettings,space,level + 1,false,onAllOptionalNull),indent + space + "\"playtestBotPlayMode\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.playtestBotPlayMode,space,level + 1,false,onAllOptionalNull),indent + space + "\"playtestPracticeMode\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.playtestPracticeMode,space,level + 1,false,onAllOptionalNull),indent + space + "\"playtestResultsSettings\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.playtestResultsSettings,space,level + 1,false,onAllOptionalNull),indent + space + "\"playtestSongScripts\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.playtestSongScripts,space,level + 1,false,onAllOptionalNull),indent + space + "\"playtestStartTime\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.playtestStartTime,space,level + 1,false,onAllOptionalNull),indent + space + "\"previousFiles\": " + new JsonWriter_$30({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.previousFiles,space,level + 1,false,onAllOptionalNull),indent + space + "\"showBeatLines\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.showBeatLines,space,level + 1,false,onAllOptionalNull),indent + space + "\"showBeatShading\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.showBeatShading,space,level + 1,false,onAllOptionalNull),indent + space + "\"showCursorLine\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.showCursorLine,space,level + 1,false,onAllOptionalNull),indent + space + "\"showDifficultyHeatmap\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.showDifficultyHeatmap,space,level + 1,false,onAllOptionalNull),indent + space + "\"showInstrumentalWaveform\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.showInstrumentalWaveform,space,level + 1,false,onAllOptionalNull),indent + space + "\"showNoteKinds\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.showNoteKinds,space,level + 1,false,onAllOptionalNull),indent + space + "\"showPreviewReflections\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.showPreviewReflections,space,level + 1,false,onAllOptionalNull),indent + space + "\"showSnapLines\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.showSnapLines,space,level + 1,false,onAllOptionalNull),indent + space + "\"showSubtitles\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.showSubtitles,space,level + 1,false,onAllOptionalNull),indent + space + "\"stackedNoteThreshold\": " + new JsonWriter_$40({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.stackedNoteThreshold,space,level + 1,false,onAllOptionalNull),indent + space + "\"theme\": " + new JsonWriter_$32({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.theme,space,level + 1,false,onAllOptionalNull),indent + space + "\"themeMusic\": " + new JsonWriter_$28({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.themeMusic,space,level + 1,false,onAllOptionalNull),indent + space + "\"uiScale\": " + new JsonWriter_$40({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.uiScale,space,level + 1,false,onAllOptionalNull),indent + space + "\"waveformFilter\": " + new JsonWriter_$44({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.waveformFilter,space,level + 1,false,onAllOptionalNull),indent + space + "\"waveformFilterStrength\": " + new JsonWriter_$40({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.waveformFilterStrength,space,level + 1,false,onAllOptionalNull),indent + space + "\"zoomLevel\": " + new JsonWriter_$42({ ignoreNullOptionals : this.ignoreNullOptionals, ignoreDefaults : this.ignoreDefaults})._write(o.zoomLevel,space,level + 1,false,onAllOptionalNull)];
+			var defaultSkips = [false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false];
+			var nullSkips = [o.chartEditorLiveInputStyle == null,o.chartEditorWaveformPos == null,o.constantScroll == null,o.constantScrollSpeed == null,o.downscroll == null,o.gridBackingAlpha == null,o.hasBackup == null,o.hiddenPlaybarItems == null,o.hitsoundVolumeOpponent == null,o.hitsoundVolumePlayer == null,o.instVolume == null,o.metronomeVolume == null,o.noteQuant == null,o.opponentVoiceVolume == null,o.playbackSpeed == null,o.playerVoiceVolume == null,o.playtestAudioSettings == null,o.playtestBotPlayMode == null,o.playtestPracticeMode == null,o.playtestResultsSettings == null,o.playtestSongScripts == null,o.playtestStartTime == null,o.previousFiles == null,o.showBeatLines == null,o.showBeatShading == null,o.showCursorLine == null,o.showDifficultyHeatmap == null,o.showInstrumentalWaveform == null,o.showNoteKinds == null,o.showPreviewReflections == null,o.showSnapLines == null,o.showSubtitles == null,o.stackedNoteThreshold == null,o.theme == null,o.themeMusic == null,o.uiScale == null,o.waveformFilter == null,o.waveformFilterStrength == null,o.zoomLevel == null];
 			var _g = [];
 			var _g1 = 0;
 			var _g2 = decl.length;
@@ -240981,9 +240981,7 @@ funkin_modding_PolymodHandler.queryPersistentAssets = function(type) {
 				result6[i6] = funkin_assets_Paths.raw(_this6[i6]);
 			}
 			funkin_util_tools_ArrayTools.append(results,result6);
-			break;
-		case "TEXT":
-			var _this7 = polymod_PolymodAssets.listInMod(modId,"TEXT");
+			var _this7 = polymod_PolymodAssets.listInMod(modId,"AUDIO_SOUND");
 			var result7 = new Array(_this7.length);
 			var _g16 = 0;
 			var _g17 = _this7.length;
@@ -240993,8 +240991,8 @@ funkin_modding_PolymodHandler.queryPersistentAssets = function(type) {
 			}
 			funkin_util_tools_ArrayTools.append(results,result7);
 			break;
-		case "VIDEO":
-			var _this8 = polymod_PolymodAssets.listInMod(modId,"VIDEO");
+		case "TEXT":
+			var _this8 = polymod_PolymodAssets.listInMod(modId,"TEXT");
 			var result8 = new Array(_this8.length);
 			var _g18 = 0;
 			var _g19 = _this8.length;
@@ -241004,8 +241002,8 @@ funkin_modding_PolymodHandler.queryPersistentAssets = function(type) {
 			}
 			funkin_util_tools_ArrayTools.append(results,result8);
 			break;
-		case "XML":
-			var _this9 = polymod_PolymodAssets.listInMod(modId,"TEXT");
+		case "VIDEO":
+			var _this9 = polymod_PolymodAssets.listInMod(modId,"VIDEO");
 			var result9 = new Array(_this9.length);
 			var _g20 = 0;
 			var _g21 = _this9.length;
@@ -241015,8 +241013,8 @@ funkin_modding_PolymodHandler.queryPersistentAssets = function(type) {
 			}
 			funkin_util_tools_ArrayTools.append(results,result9);
 			break;
-		default:
-			var _this10 = polymod_PolymodAssets.listInMod(modId,"UNKNOWN");
+		case "XML":
+			var _this10 = polymod_PolymodAssets.listInMod(modId,"TEXT");
 			var result10 = new Array(_this10.length);
 			var _g22 = 0;
 			var _g23 = _this10.length;
@@ -241025,6 +241023,17 @@ funkin_modding_PolymodHandler.queryPersistentAssets = function(type) {
 				result10[i10] = funkin_assets_Paths.raw(_this10[i10]);
 			}
 			funkin_util_tools_ArrayTools.append(results,result10);
+			break;
+		default:
+			var _this11 = polymod_PolymodAssets.listInMod(modId,"UNKNOWN");
+			var result11 = new Array(_this11.length);
+			var _g24 = 0;
+			var _g25 = _this11.length;
+			while(_g24 < _g25) {
+				var i11 = _g24++;
+				result11[i11] = funkin_assets_Paths.raw(_this11[i11]);
+			}
+			funkin_util_tools_ArrayTools.append(results,result11);
 		}
 	}
 	return results;
@@ -297374,6 +297383,67 @@ funkin_play_notes_Strumline.prototype = $extend(flixel_group_FlxTypedSpriteGroup
 			return value;
 		}
 	}
+	,set_visible: function(value) {
+		var scriptCls = this._asc == null ? null : polymod_hscript_PolymodScriptBridge.findOverride(this._asc,this._skipAscFrom,"set_visible");
+		if(scriptCls != null) {
+			return polymod_hscript_PolymodScriptBridge.callOn(scriptCls,"set_visible",[value]);
+		} else {
+			flixel_group_FlxTypedSpriteGroup.prototype.set_visible.call(this,value);
+			if(this.background != null) {
+				this.background.set_visible(value);
+			}
+			return value;
+		}
+	}
+	,set_exists: function(value) {
+		var scriptCls = this._asc == null ? null : polymod_hscript_PolymodScriptBridge.findOverride(this._asc,this._skipAscFrom,"set_exists");
+		if(scriptCls != null) {
+			return polymod_hscript_PolymodScriptBridge.callOn(scriptCls,"set_exists",[value]);
+		} else {
+			flixel_group_FlxTypedSpriteGroup.prototype.set_exists.call(this,value);
+			if(this.background != null) {
+				this.background.set_exists(value);
+			}
+			return value;
+		}
+	}
+	,set_camera: function(value) {
+		var scriptCls = this._asc == null ? null : polymod_hscript_PolymodScriptBridge.findOverride(this._asc,this._skipAscFrom,"set_camera");
+		if(scriptCls != null) {
+			return polymod_hscript_PolymodScriptBridge.callOn(scriptCls,"set_camera",[value]);
+		} else {
+			flixel_group_FlxTypedSpriteGroup.prototype.set_camera.call(this,value);
+			if(this.background != null) {
+				this.background.set_camera(value);
+			}
+			return value;
+		}
+	}
+	,set_cameras: function(value) {
+		var scriptCls = this._asc == null ? null : polymod_hscript_PolymodScriptBridge.findOverride(this._asc,this._skipAscFrom,"set_cameras");
+		if(scriptCls != null) {
+			return polymod_hscript_PolymodScriptBridge.callOn(scriptCls,"set_cameras",[value]);
+		} else {
+			flixel_group_FlxTypedSpriteGroup.prototype.set_cameras.call(this,value);
+			if(this.background != null) {
+				this.background.set_cameras(value);
+			}
+			return value;
+		}
+	}
+	,destroy: function() {
+		var scriptCls = this._asc == null ? null : polymod_hscript_PolymodScriptBridge.findOverride(this._asc,this._skipAscFrom,"destroy");
+		if(scriptCls != null) {
+			polymod_hscript_PolymodScriptBridge.callOn(scriptCls,"destroy",[]);
+		} else {
+			var __ps = funkin_play_notes_Strumline.__patch_destroy;
+			if(__ps != null) {
+				polymod_patch_Patches.run(__ps,this,[]);
+				return;
+			}
+			this.__orig_funkin_play_notes_Strumline_destroy();
+		}
+	}
 	,get_width: function() {
 		var scriptCls = this._asc == null ? null : polymod_hscript_PolymodScriptBridge.findOverride(this._asc,this._skipAscFrom,"get_width");
 		if(scriptCls != null) {
@@ -298082,6 +298152,13 @@ funkin_play_notes_Strumline.prototype = $extend(flixel_group_FlxTypedSpriteGroup
 			tmp1 = tmp2 != null ? tmp2.scrollSpeed : null;
 		}
 		this.scrollSpeed = tmp1 != null ? tmp1 : 1.0;
+	}
+	,__orig_funkin_play_notes_Strumline_destroy: function() {
+		flixel_group_FlxTypedSpriteGroup.prototype.destroy.call(this);
+		if(this.background != null) {
+			this.background.destroy();
+			this.background = null;
+		}
 	}
 	,__orig_funkin_play_notes_Strumline_update: function(elapsed) {
 		flixel_group_FlxTypedSpriteGroup.prototype.update.call(this,elapsed);
@@ -308316,6 +308393,17 @@ var funkin_save_Save = function(data) {
 	},function(value) {
 		data.optionsChartEditor.showBeatLines = value;
 	});
+	var tmp = data.optionsChartEditor.showBeatShading;
+	this.chartEditorShowBeatShading = new funkin_save_SaveProperty(tmp != null && tmp,function() {
+		var tmp = data.optionsChartEditor.showBeatShading;
+		if(tmp != null) {
+			return tmp;
+		} else {
+			return false;
+		}
+	},function(value) {
+		data.optionsChartEditor.showBeatShading = value;
+	});
 	var tmp = data.optionsChartEditor.showSnapLines;
 	this.chartEditorShowSnapLines = new funkin_save_SaveProperty(tmp != null ? tmp : true,function() {
 		var tmp = data.optionsChartEditor.showSnapLines;
@@ -308739,25 +308827,25 @@ funkin_save_Save.clearData = function() {
 funkin_save_Save.getDefaultData = function() {
 	var tmp = thx_Dynamics.clone(funkin_save_Save.SAVE_DATA_VERSION);
 	var tmp1 = { levels : new haxe_ds_StringMap(), songs : new haxe_ds_StringMap()};
-	return { version : tmp, volume : 1.0, mute : false, api : { newgrounds : { sessionId : null}}, scores : tmp1, favoriteSongs : [], options : { framerate : 60, naughtyness : true, downscroll : false, flashingLights : true, zoomCamera : true, debugDisplay : "Off", debugDisplayBGOpacity : 50, subtitles : true, hapticsMode : "All", hapticsIntensityMultiplier : 1, controlsScheme : "Arrows", autoPause : true, vsyncMode : "Off", strumlineBackgroundOpacity : 0, autoFullscreen : false, globalOffset : 0, audioVisualOffset : 0, unlockedFramerate : false, enabledDiscordRPC : true, screenshot : { shouldHideMouse : true, fancyPreview : true, previewOnSave : true}, controls : { p1 : { keyboard : { }, gamepad : { }}, p2 : { keyboard : { }, gamepad : { }}}}, mods : { enabledMods : [], modOptions : new haxe_ds_StringMap()}, unlocks : { charactersSeen : ["bf"], oldChar : false}, optionsChartEditor : { previousFiles : [], noteQuant : 3, zoomLevel : 6, chartEditorLiveInputStyle : "NumberKeys", chartEditorWaveformPos : "Overlay", showInstrumentalWaveform : false, waveformFilter : "None", waveformFilterStrength : 0.5, theme : "Light", playtestStartTime : false, playtestAudioSettings : false, playtestResultsSettings : false, playtestPracticeMode : false, playtestBotPlayMode : false, playtestSongScripts : true, stackedNoteThreshold : 0.0, downscroll : false, showNoteKinds : true, showDifficultyHeatmap : false, showPreviewReflections : true, showBeatLines : true, showSnapLines : true, showCursorLine : true, constantScroll : false, constantScrollSpeed : 1.0, uiScale : 1.45, gridBackingAlpha : 0.92, metronomeVolume : 1.0, hitsoundVolumePlayer : 1.0, hitsoundVolumeOpponent : 1.0, instVolume : 1.0, playerVoiceVolume : 1.0, opponentVoiceVolume : 1.0, playbackSpeed : 0.5, themeMusic : true}, optionsStageEditor : { previousFiles : [], moveStep : "1px", angleStep : 5, theme : "Light", bfChar : "bf", gfChar : "gf", dadChar : "dad"}, optionsCameraEditor : { previousFiles : [], theme : "Light", zoomToPlayhead : false, fitCameraToViewport : false}, optionsQuickMenu : { firstRun : false}};
+	return { version : tmp, volume : 1.0, mute : false, api : { newgrounds : { sessionId : null}}, scores : tmp1, favoriteSongs : [], options : { framerate : 60, naughtyness : true, downscroll : false, flashingLights : true, zoomCamera : true, debugDisplay : "Off", debugDisplayBGOpacity : 50, subtitles : true, hapticsMode : "All", hapticsIntensityMultiplier : 1, controlsScheme : "Arrows", autoPause : true, vsyncMode : "Off", strumlineBackgroundOpacity : 0, autoFullscreen : false, globalOffset : 0, audioVisualOffset : 0, unlockedFramerate : false, enabledDiscordRPC : true, screenshot : { shouldHideMouse : true, fancyPreview : true, previewOnSave : true}, controls : { p1 : { keyboard : { }, gamepad : { }}, p2 : { keyboard : { }, gamepad : { }}}}, mods : { enabledMods : [], modOptions : new haxe_ds_StringMap()}, unlocks : { charactersSeen : ["bf"], oldChar : false}, optionsChartEditor : { previousFiles : [], noteQuant : 3, zoomLevel : 6, chartEditorLiveInputStyle : "NumberKeys", chartEditorWaveformPos : "Overlay", showInstrumentalWaveform : false, waveformFilter : "None", waveformFilterStrength : 0.5, theme : "Light", playtestStartTime : false, playtestAudioSettings : false, playtestResultsSettings : false, playtestPracticeMode : false, playtestBotPlayMode : false, playtestSongScripts : true, stackedNoteThreshold : 0.0, downscroll : false, showNoteKinds : true, showDifficultyHeatmap : false, showPreviewReflections : true, showBeatLines : true, showBeatShading : false, showSnapLines : true, showCursorLine : true, constantScroll : false, constantScrollSpeed : 1.0, uiScale : 1.45, gridBackingAlpha : 0.92, metronomeVolume : 1.0, hitsoundVolumePlayer : 1.0, hitsoundVolumeOpponent : 1.0, instVolume : 1.0, playerVoiceVolume : 1.0, opponentVoiceVolume : 1.0, playbackSpeed : 0.5, themeMusic : true}, optionsStageEditor : { previousFiles : [], moveStep : "1px", angleStep : 5, theme : "Light", bfChar : "bf", gfChar : "gf", dadChar : "dad"}, optionsCameraEditor : { previousFiles : [], theme : "Light", zoomToPlayhead : false, fitCameraToViewport : false}, optionsQuickMenu : { firstRun : false}};
 };
 funkin_save_Save.loadFromSlot = function(slot) {
-	haxe_Log.trace("[SAVE] Loading save from slot " + slot + "...",{ fileName : "source/funkin/save/Save.hx", lineNumber : 1038, className : "funkin.save.Save", methodName : "loadFromSlot"});
+	haxe_Log.trace("[SAVE] Loading save from slot " + slot + "...",{ fileName : "source/funkin/save/Save.hx", lineNumber : 1041, className : "funkin.save.Save", methodName : "loadFromSlot"});
 	flixel_FlxG.save.bind("Funkin" + slot,"FunkinCrew");
 	var _g = flixel_FlxG.save.status;
 	switch(_g._hx_index) {
 	case 0:
-		haxe_Log.trace("[SAVE] Save data in slot " + slot + " is empty, checking for legacy save data...",{ fileName : "source/funkin/save/Save.hx", lineNumber : 1045, className : "funkin.save.Save", methodName : "loadFromSlot"});
+		haxe_Log.trace("[SAVE] Save data in slot " + slot + " is empty, checking for legacy save data...",{ fileName : "source/funkin/save/Save.hx", lineNumber : 1048, className : "funkin.save.Save", methodName : "loadFromSlot"});
 		var _g1 = funkin_save_Save.system.fetchLegacySaveData();
 		switch(_g1._hx_index) {
 		case 0:
 			var legacySaveData = _g1.v;
-			haxe_Log.trace("[SAVE] Found legacy save data. Converting...",{ fileName : "source/funkin/save/Save.hx", lineNumber : 1056, className : "funkin.save.Save", methodName : "loadFromSlot"});
+			haxe_Log.trace("[SAVE] Found legacy save data. Converting...",{ fileName : "source/funkin/save/Save.hx", lineNumber : 1059, className : "funkin.save.Save", methodName : "loadFromSlot"});
 			var gameSave = funkin_save_migrator_SaveDataMigrator.migrateFromLegacy(legacySaveData);
 			flixel_FlxG.save.mergeData(gameSave.data,true);
 			return gameSave;
 		case 1:
-			haxe_Log.trace("[SAVE] No legacy save data found.",{ fileName : "source/funkin/save/Save.hx", lineNumber : 1050, className : "funkin.save.Save", methodName : "loadFromSlot"});
+			haxe_Log.trace("[SAVE] No legacy save data found.",{ fileName : "source/funkin/save/Save.hx", lineNumber : 1053, className : "funkin.save.Save", methodName : "loadFromSlot"});
 			var gameSave = new funkin_save_Save();
 			flixel_FlxG.save.mergeData(gameSave.data,true);
 			return gameSave;
@@ -308766,7 +308854,7 @@ funkin_save_Save.loadFromSlot = function(slot) {
 	case 1:
 		var _g1 = _g.name;
 		var _g1 = _g.path;
-		haxe_Log.trace("[SAVE] Loaded existing save data in slot " + slot + ".",{ fileName : "source/funkin/save/Save.hx", lineNumber : 1064, className : "funkin.save.Save", methodName : "loadFromSlot"});
+		haxe_Log.trace("[SAVE] Loaded existing save data in slot " + slot + ".",{ fileName : "source/funkin/save/Save.hx", lineNumber : 1067, className : "funkin.save.Save", methodName : "loadFromSlot"});
 		var gameSave = funkin_save_migrator_SaveDataMigrator.migrate(flixel_FlxG.save.data);
 		flixel_FlxG.save.mergeData(gameSave.data,true);
 		return gameSave;
@@ -308781,11 +308869,11 @@ funkin_save_Save.loadFromSlot = function(slot) {
 			var exception = type.e;
 			var message1 = haxe_Log.trace;
 			var tmp = exception.get_stack();
-			message1("[SAVE] Parsing stack trace:\n" + (tmp == null ? "null" : haxe_CallStack.toString(tmp)),{ fileName : "source/funkin/save/Save.hx", lineNumber : 1081, className : "funkin.save.Save", methodName : "loadFromSlot"});
+			message1("[SAVE] Parsing stack trace:\n" + (tmp == null ? "null" : haxe_CallStack.toString(tmp)),{ fileName : "source/funkin/save/Save.hx", lineNumber : 1084, className : "funkin.save.Save", methodName : "loadFromSlot"});
 			message = "Failed to encode the save data: " + exception.get_message();
 			break;
 		}
-		haxe_Log.trace("[SAVE] Save error in slot " + slot + ": " + message,{ fileName : "source/funkin/save/Save.hx", lineNumber : 1085, className : "funkin.save.Save", methodName : "loadFromSlot"});
+		haxe_Log.trace("[SAVE] Save error in slot " + slot + ": " + message,{ fileName : "source/funkin/save/Save.hx", lineNumber : 1088, className : "funkin.save.Save", methodName : "loadFromSlot"});
 		return funkin_save_Save.handleSaveDataError(slot,message);
 	case 3:
 		var type = _g.type;
@@ -308805,7 +308893,7 @@ funkin_save_Save.loadFromSlot = function(slot) {
 			var exception = type.exception;
 			var message1 = haxe_Log.trace;
 			var tmp = exception.get_stack();
-			message1("[SAVE] I/O stack trace:\n" + (tmp == null ? "null" : haxe_CallStack.toString(tmp)),{ fileName : "source/funkin/save/Save.hx", lineNumber : 1098, className : "funkin.save.Save", methodName : "loadFromSlot"});
+			message1("[SAVE] I/O stack trace:\n" + (tmp == null ? "null" : haxe_CallStack.toString(tmp)),{ fileName : "source/funkin/save/Save.hx", lineNumber : 1101, className : "funkin.save.Save", methodName : "loadFromSlot"});
 			message = "An I/O error occurred while loading the save: " + exception.get_message();
 			break;
 		case 3:
@@ -308813,15 +308901,15 @@ funkin_save_Save.loadFromSlot = function(slot) {
 			var exception = type.exception;
 			var message1 = haxe_Log.trace;
 			var tmp = exception.get_stack();
-			message1("[SAVE] Parsing stack trace:\n" + (tmp == null ? "null" : haxe_CallStack.toString(tmp)),{ fileName : "source/funkin/save/Save.hx", lineNumber : 1102, className : "funkin.save.Save", methodName : "loadFromSlot"});
+			message1("[SAVE] Parsing stack trace:\n" + (tmp == null ? "null" : haxe_CallStack.toString(tmp)),{ fileName : "source/funkin/save/Save.hx", lineNumber : 1105, className : "funkin.save.Save", methodName : "loadFromSlot"});
 			message = "Failed to parse the save data: " + exception.get_message() + ("\nSave data length: " + rawData.length + " characters.");
 			break;
 		}
-		haxe_Log.trace("[SAVE] Load error in slot " + slot + ": " + message,{ fileName : "source/funkin/save/Save.hx", lineNumber : 1106, className : "funkin.save.Save", methodName : "loadFromSlot"});
+		haxe_Log.trace("[SAVE] Load error in slot " + slot + ": " + message,{ fileName : "source/funkin/save/Save.hx", lineNumber : 1109, className : "funkin.save.Save", methodName : "loadFromSlot"});
 		return funkin_save_Save.handleSaveDataError(slot,message);
 	case 4:
 		var msg = _g.msg;
-		haxe_Log.trace("[SAVE] Encountered deprecated save error: " + msg,{ fileName : "source/funkin/save/Save.hx", lineNumber : 1071, className : "funkin.save.Save", methodName : "loadFromSlot"});
+		haxe_Log.trace("[SAVE] Encountered deprecated save error: " + msg,{ fileName : "source/funkin/save/Save.hx", lineNumber : 1074, className : "funkin.save.Save", methodName : "loadFromSlot"});
 		return funkin_save_Save.handleSaveDataError(slot,"Legacy save error: " + msg);
 	}
 };
@@ -308841,9 +308929,9 @@ funkin_save_Save.debug_queryBadSaveData = function() {
 	var RECOVERY_SLOT_END = 1100;
 	var firstBadSaveData = funkin_save_Save.querySlotRange(RECOVERY_SLOT_START,RECOVERY_SLOT_END);
 	if(firstBadSaveData > 0) {
-		haxe_Log.trace("[SAVE] Found bad save data in slot " + firstBadSaveData + "!",{ fileName : "source/funkin/save/Save.hx", lineNumber : 1146, className : "funkin.save.Save", methodName : "debug_queryBadSaveData"});
-		haxe_Log.trace("We should look into recovery...",{ fileName : "source/funkin/save/Save.hx", lineNumber : 1147, className : "funkin.save.Save", methodName : "debug_queryBadSaveData"});
-		haxe_Log.trace(haxe_format_JsonPrinter.print(funkin_save_Save.fetchFromSlotRaw(firstBadSaveData),null,null),{ fileName : "source/funkin/save/Save.hx", lineNumber : 1148, className : "funkin.save.Save", methodName : "debug_queryBadSaveData"});
+		haxe_Log.trace("[SAVE] Found bad save data in slot " + firstBadSaveData + "!",{ fileName : "source/funkin/save/Save.hx", lineNumber : 1149, className : "funkin.save.Save", methodName : "debug_queryBadSaveData"});
+		haxe_Log.trace("We should look into recovery...",{ fileName : "source/funkin/save/Save.hx", lineNumber : 1150, className : "funkin.save.Save", methodName : "debug_queryBadSaveData"});
+		haxe_Log.trace(haxe_format_JsonPrinter.print(funkin_save_Save.fetchFromSlotRaw(firstBadSaveData),null,null),{ fileName : "source/funkin/save/Save.hx", lineNumber : 1151, className : "funkin.save.Save", methodName : "debug_queryBadSaveData"});
 	}
 };
 funkin_save_Save.fetchFromSlotRaw = function(slot) {
@@ -308891,16 +308979,16 @@ funkin_save_Save.saveToNewgrounds = function() {
 	if(funkin_save_Save._instance == null) {
 		return;
 	}
-	haxe_Log.trace("[SAVE] Saving Save Data to Newgrounds...",{ fileName : "source/funkin/save/Save.hx", lineNumber : 1249, className : "funkin.save.Save", methodName : "saveToNewgrounds"});
+	haxe_Log.trace("[SAVE] Saving Save Data to Newgrounds...",{ fileName : "source/funkin/save/Save.hx", lineNumber : 1252, className : "funkin.save.Save", methodName : "saveToNewgrounds"});
 	funkin_api_newgrounds_NGSaveSlot.get_instance().save(funkin_save_Save._instance.data);
 };
 funkin_save_Save.loadFromNewgrounds = function(onFinish) {
-	haxe_Log.trace("[SAVE] Loading Save Data from Newgrounds...",{ fileName : "source/funkin/save/Save.hx", lineNumber : 1259, className : "funkin.save.Save", methodName : "loadFromNewgrounds"});
+	haxe_Log.trace("[SAVE] Loading Save Data from Newgrounds...",{ fileName : "source/funkin/save/Save.hx", lineNumber : 1262, className : "funkin.save.Save", methodName : "loadFromNewgrounds"});
 	funkin_api_newgrounds_NGSaveSlot.get_instance().load(function(data) {
 		flixel_FlxG.save.bind("Funkin" + 1,"FunkinCrew");
 		if(flixel_FlxG.save.status != flixel_util_FlxSaveStatus.EMPTY) {
 			var backupSlot = funkin_save_Save.system.archiveBadSaveData(flixel_FlxG.save.data);
-			haxe_Log.trace("[SAVE] Backed up current save data in case of emergency to " + backupSlot + "!",{ fileName : "source/funkin/save/Save.hx", lineNumber : 1269, className : "funkin.save.Save", methodName : "loadFromNewgrounds"});
+			haxe_Log.trace("[SAVE] Backed up current save data in case of emergency to " + backupSlot + "!",{ fileName : "source/funkin/save/Save.hx", lineNumber : 1272, className : "funkin.save.Save", methodName : "loadFromNewgrounds"});
 		}
 		flixel_FlxG.save.erase();
 		flixel_FlxG.save.bind("Funkin" + 1,"FunkinCrew");
@@ -308977,6 +309065,7 @@ funkin_save_Save.prototype = {
 	,chartEditorShowDifficultyHeatmap: null
 	,chartEditorShowPreviewReflections: null
 	,chartEditorShowBeatLines: null
+	,chartEditorShowBeatShading: null
 	,chartEditorShowSnapLines: null
 	,chartEditorShowCursorLine: null
 	,chartEditorConstantScroll: null
@@ -309103,9 +309192,9 @@ funkin_save_Save.prototype = {
 		if(scriptCls != null) {
 			polymod_hscript_PolymodScriptBridge.callOn(scriptCls,"addCharacterSeen",[character]);
 		} else if(this.data.unlocks.charactersSeen.indexOf(character) == -1) {
-			haxe_Log.trace(funkin_util_AnsiUtil.apply(funkin_util_AnsiUtil.apply(" SAVE ","\x1B[1m"),"\x1B[48;2;0;238;255m") + ("Seen character \"" + character + "\" in Character Select!"),{ fileName : "source/funkin/save/Save.hx", lineNumber : 515, className : "funkin.save.Save", methodName : "addCharacterSeen"});
+			haxe_Log.trace(funkin_util_AnsiUtil.apply(funkin_util_AnsiUtil.apply(" SAVE ","\x1B[1m"),"\x1B[48;2;0;238;255m") + ("Seen character \"" + character + "\" in Character Select!"),{ fileName : "source/funkin/save/Save.hx", lineNumber : 518, className : "funkin.save.Save", methodName : "addCharacterSeen"});
 			this.data.unlocks.charactersSeen.push(character);
-			haxe_Log.trace(funkin_util_AnsiUtil.apply(funkin_util_AnsiUtil.apply(" SAVE ","\x1B[1m"),"\x1B[48;2;0;238;255m") + ("New list of characters seen: " + Std.string(this.data.unlocks.charactersSeen)),{ fileName : "source/funkin/save/Save.hx", lineNumber : 517, className : "funkin.save.Save", methodName : "addCharacterSeen"});
+			haxe_Log.trace(funkin_util_AnsiUtil.apply(funkin_util_AnsiUtil.apply(" SAVE ","\x1B[1m"),"\x1B[48;2;0;238;255m") + ("New list of characters seen: " + Std.string(this.data.unlocks.charactersSeen)),{ fileName : "source/funkin/save/Save.hx", lineNumber : 520, className : "funkin.save.Save", methodName : "addCharacterSeen"});
 			funkin_save_Save.system.flush();
 		}
 	}
@@ -309505,7 +309594,7 @@ funkin_save_Save.prototype = {
 			case "pico":
 				return this.hasBeatenLevel("weekend1");
 			default:
-				haxe_Log.trace("Unknown character ID: " + characterId,{ fileName : "source/funkin/save/Save.hx", lineNumber : 995, className : "funkin.save.Save", methodName : "isCharacterUnlocked"});
+				haxe_Log.trace("Unknown character ID: " + characterId,{ fileName : "source/funkin/save/Save.hx", lineNumber : 998, className : "funkin.save.Save", methodName : "isCharacterUnlocked"});
 				return true;
 			}
 		}
@@ -309564,7 +309653,7 @@ funkin_save_Save.prototype = {
 		if(scriptCls != null) {
 			polymod_hscript_PolymodScriptBridge.callOn(scriptCls,"debug_dumpSaveJsonPrint",[]);
 		} else {
-			haxe_Log.trace(this.serialize(),{ fileName : "source/funkin/save/Save.hx", lineNumber : 1239, className : "funkin.save.Save", methodName : "debug_dumpSaveJsonPrint"});
+			haxe_Log.trace(this.serialize(),{ fileName : "source/funkin/save/Save.hx", lineNumber : 1242, className : "funkin.save.Save", methodName : "debug_dumpSaveJsonPrint"});
 		}
 	}
 	,_asc: null
@@ -546047,9 +546136,9 @@ funkin_util_Constants.ONE_CLICK_MODELS = (function($this) {
 funkin_util_Constants.ONE_CLICK_CATEGORY_ROOT = 29202;
 funkin_util_Constants.ONE_CLICK_CATEGORIES_URL = "https://gamebanana.com/apiv11/Mod/Categories?_sSort=a_to_z&_bShowEmpty=true&_idCategoryRow=";
 funkin_util_Constants.GIT_BRANCH = "preview/public-playtest";
-funkin_util_Constants.GIT_HASH = "d439aad";
+funkin_util_Constants.GIT_HASH = "1a142fd";
 funkin_util_Constants.GIT_HAS_LOCAL_CHANGES = false;
-funkin_util_Constants.LIBRARY_VERSIONS = ["FlxPartialSound git(https://github.com/FunkinCrew/FlxPartialSound/:e664e49e4dc86e44825040fdcdcc8e9c8972cccf","astc-compressor git(https://github.com/KarimAkra/astc-compressor/:6c0fa6f46d3547ca58859b6ede87e659018a7ff5","extension-admob git(https://github.com/FunkinCrew/extension-admob/:c3fea546634c0e799195e6c45d1666e1683ee59d","extension-agesignals git(https://github.com/FunkinCrew/extension-agesignals/:26a95f90c39db95d9fab59244f22e612b2295957","extension-androidtools haxelib(2.2.2)","dox haxelib(1.6.0)","extension-haptics git(https://github.com/LimeExtensions/extension-haptics/:8978b34b437f943a0d164bd6b3d8b69bd0025081","extension-iapcore git(https://github.com/LimeExtensions/extension-iapcore/:fd22c391be8bb59ded6c0b3f5fcc5f6358dd8897","extension-iarcore git(https://github.com/LimeExtensions/extension-iarcore/:a78e49fe69feecef9abcdbcfd08ccc510ed00c6c","extension-webviewcore git(https://github.com/LimeExtensions/extension-webviewcore/:82f84ca88261dbdeca9a5276c594dac5209886ca","flixel git(https://github.com/FunkinCrew/flixel/:85f522d0bb1fda402ef3dacccad6532cfc60f00b","flixel-addons git(https://github.com/FunkinCrew/flixel-addons/:7df068dbecefa40328d60a1849126a8318b3c80e","flixel-animate git(https://github.com/FunkinCrew/flixel-animate/:70ed0b989adfbdda57856157852e53735a943107","format haxelib(3.8.0)","svg haxelib(1.1.3)","funkin.vis git(https://github.com/FunkinCrew/funkVis/:b6717304eb154f7b1201ca56b789c01b6a43439f","tink_core haxelib(1.26.0)","hamcrest haxelib(3.0.0)","haxe-concurrent git(https://github.com/FunkinCrew/haxe-concurrent/:3624fbd33e315b0684696bf310798a56d524a8f5","haxeui-core git(https://github.com/FunkinCrew/haxeui-core/:ea3873f418a2057375f5555f09fa0fe13a962dd2","haxeui-flixel git(https://github.com/FunkinCrew/haxeui-flixel/:bc9600e8c6a02298daf0403f933b9dc85c01429a","hxcpp git(https://github.com/FunkinCrew/hxcpp/:8be3d0fbc0303d85448bf7e7519489f0566125e2","hxcpp-debug-server git(https://github.com/FunkinCrew/hxcpp-debugger/hxcpp-debug-server:7459934666a473a4cc4d066ba4a93ef92f1ce94c","hxdiscord_rpc haxelib(1.3.0)","hxjsonast git(https://github.com/nadako/hxjsonast/:20e72cc68c823496359775ac1f06500e67f189d5","hxgamemode haxelib(1.0.1)","hxp haxelib(1.3.0)","hxvlc haxelib(2.3.2)","json2object git(https://github.com/FunkinCrew/json2object/:316eaefbbe6ea4aad9726611662a75605c2f6b20","jsonpatch haxelib(1.1.0)","jsonpath git(https://github.com/EliteMasterEric/jsonpath/:23f5821ed0a5241c10afe2fa12bfb6ae4fb8f17f","lime git(https://github.com/FunkinCrew/lime/:02b14fd0a68d664268f717537c842e639fddf9ff","newgrounds git(https://github.com/FunkinCrew/Newgrounds/:60162762e6ca65da011ffee7a6617f547ea5dff9","openfl git(https://github.com/FunkinCrew/openfl/:715890b172faaf273fde9b96bdbf6d8cb7da21ef","polymod git(https://github.com/FunkinCrew/polymod/:3020ed94b2edafada9aeef49940344894b9f9eb4","thx.core git(https://github.com/fponticelli/thx.core/:2bf2b992e06159510f595554e6b952e47922f128","thx.semver git(https://github.com/FunkinCrew/thx.semver/:d7ed6011c506130702ef4953a9ec8ecc86b32210"];
+funkin_util_Constants.LIBRARY_VERSIONS = ["FlxPartialSound git(https://github.com/FunkinCrew/FlxPartialSound/:e664e49e4dc86e44825040fdcdcc8e9c8972cccf","astc-compressor git(https://github.com/KarimAkra/astc-compressor/:6c0fa6f46d3547ca58859b6ede87e659018a7ff5","extension-admob git(https://github.com/FunkinCrew/extension-admob/:c3fea546634c0e799195e6c45d1666e1683ee59d","extension-agesignals git(https://github.com/FunkinCrew/extension-agesignals/:26a95f90c39db95d9fab59244f22e612b2295957","extension-androidtools haxelib(2.2.2)","dox haxelib(1.6.0)","extension-haptics git(https://github.com/LimeExtensions/extension-haptics/:8978b34b437f943a0d164bd6b3d8b69bd0025081","extension-iapcore git(https://github.com/LimeExtensions/extension-iapcore/:fd22c391be8bb59ded6c0b3f5fcc5f6358dd8897","extension-iarcore git(https://github.com/LimeExtensions/extension-iarcore/:a78e49fe69feecef9abcdbcfd08ccc510ed00c6c","extension-webviewcore git(https://github.com/LimeExtensions/extension-webviewcore/:82f84ca88261dbdeca9a5276c594dac5209886ca","flixel git(https://github.com/FunkinCrew/flixel/:85f522d0bb1fda402ef3dacccad6532cfc60f00b","flixel-addons git(https://github.com/FunkinCrew/flixel-addons/:7df068dbecefa40328d60a1849126a8318b3c80e","flixel-animate git(https://github.com/FunkinCrew/flixel-animate/:70ed0b989adfbdda57856157852e53735a943107","format haxelib(3.8.0)","svg haxelib(1.1.3)","funkin.vis git(https://github.com/FunkinCrew/funkVis/:b6717304eb154f7b1201ca56b789c01b6a43439f","tink_core haxelib(1.26.0)","hamcrest haxelib(3.0.0)","haxe-concurrent git(https://github.com/FunkinCrew/haxe-concurrent/:3624fbd33e315b0684696bf310798a56d524a8f5","haxeui-core git(https://github.com/FunkinCrew/haxeui-core/:ea3873f418a2057375f5555f09fa0fe13a962dd2","haxeui-flixel git(https://github.com/FunkinCrew/haxeui-flixel/:bc9600e8c6a02298daf0403f933b9dc85c01429a","hxcpp git(https://github.com/FunkinCrew/hxcpp/:0a1a442fd058e5dc48c726904d3e473f4082039d","hxcpp-debug-server git(https://github.com/FunkinCrew/hxcpp-debugger/hxcpp-debug-server:7459934666a473a4cc4d066ba4a93ef92f1ce94c","hxdiscord_rpc haxelib(1.3.0)","hxjsonast git(https://github.com/nadako/hxjsonast/:20e72cc68c823496359775ac1f06500e67f189d5","hxgamemode haxelib(1.0.1)","hxp haxelib(1.3.0)","hxvlc haxelib(2.3.2)","json2object git(https://github.com/FunkinCrew/json2object/:316eaefbbe6ea4aad9726611662a75605c2f6b20","jsonpatch haxelib(1.1.0)","jsonpath git(https://github.com/EliteMasterEric/jsonpath/:23f5821ed0a5241c10afe2fa12bfb6ae4fb8f17f","lime git(https://github.com/FunkinCrew/lime/:02b14fd0a68d664268f717537c842e639fddf9ff","newgrounds git(https://github.com/FunkinCrew/Newgrounds/:60162762e6ca65da011ffee7a6617f547ea5dff9","openfl git(https://github.com/FunkinCrew/openfl/:715890b172faaf273fde9b96bdbf6d8cb7da21ef","polymod git(https://github.com/FunkinCrew/polymod/:3020ed94b2edafada9aeef49940344894b9f9eb4","thx.core git(https://github.com/fponticelli/thx.core/:2bf2b992e06159510f595554e6b952e47922f128","thx.semver git(https://github.com/FunkinCrew/thx.semver/:d7ed6011c506130702ef4953a9ec8ecc86b32210"];
 funkin_util_Constants.COLOR_HEALTH_BAR_RED = -65536;
 funkin_util_Constants.COLOR_HEALTH_BAR_GREEN = -10027213;
 funkin_util_Constants.COLOR_NOTES = [-56662,-16716033,-16724992,-3403503];
@@ -547537,6 +547626,7 @@ funkin_play_notes_Strumline.__patch_scrollRate = null;
 funkin_play_notes_Strumline.__patch_noteY = null;
 funkin_play_notes_Strumline.__patch_noteDistance = null;
 funkin_play_notes_Strumline.__patch_resetScrollSpeed = null;
+funkin_play_notes_Strumline.__patch_destroy = null;
 funkin_play_notes_Strumline.__patch_update = null;
 funkin_play_notes_Strumline.__patch_getNotesMayHit = null;
 funkin_play_notes_Strumline.__patch_getHoldNotesHitOrMissed = null;
