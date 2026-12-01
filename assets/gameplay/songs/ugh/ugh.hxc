@@ -18,12 +18,12 @@ class UghSong extends Song
 
   function queryAssets(type:AssetType):Array<AssetPath>
   {
-    var results = super.queryAssets(type);
+    var results:Array<AssetPath> = Song.queryAssets(type, entryId, params);
 
     switch (type)
     {
       case "VIDEO":
-        results = results.concat([NewPaths.video('gameplay/songs/ugh/cutscene', 'mkv')]);
+        results.push(NewPaths.video('gameplay/songs/ugh/cutscene', 'mkv'));
       default:
         // nothing
     }
